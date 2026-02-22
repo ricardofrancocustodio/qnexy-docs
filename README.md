@@ -50,7 +50,7 @@ Nossa primeira vertical especializada foca na **Transformação Digital para Ins
 ## 🔗 Conecte-se conosco
 * **Website:** [qnexy.com](https://qnexy.com)
 * **LinkedIn:** [Link da sua Página]
-* **Instagram:** [@qnexy](https://instagram.com/qnexy)
+* **Instagram:** [@qnexy](https://instagram.com/qnexymanager)
 
 ---
 © 2024 Qnexy - Administrador Virtual Inteligente.
